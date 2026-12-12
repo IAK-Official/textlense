@@ -22,7 +22,7 @@ To type commands on the server, open the instance and click **Connect using SSH*
 ## 2. Download the code (on the server)
 **Public repository:**
 ```bash
-git clone https://github.com/YOUR-NAME/textlens.git
+git clone https://github.com/IAK-Official/textlense.git textlens
 ```
 **Private repository:** the server needs its own read-only key.
 ```bash
@@ -32,7 +32,7 @@ cat ~/.ssh/id_ed25519.pub
 Copy the printed line to GitHub: the repository's **Settings > Deploy keys > Add deploy key**
 (leave "Allow write access" off). Then:
 ```bash
-git clone git@github.com:YOUR-NAME/textlens.git
+git clone git@github.com:IAK-Official/textlense.git textlens
 ```
 
 ## 3. Install (on the server)
