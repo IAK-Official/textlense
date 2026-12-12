@@ -1,0 +1,16 @@
+# Starts the Python backend with the server and restarts it after a crash.
+[Unit]
+Description=TextLens backend
+After=network.target
+
+[Service]
+User=textlens
+WorkingDirectory=/opt/textlens/backend
+ExecStart=/opt/textlens/backend/.venv/bin/python -m uvicorn main:app --host 127.0.0.1 --port 8000
+Restart=always
+RestartSec=3
+# Stop a runaway analysis before it uses all of the server's 2 GB.
+MemoryMax=1300M
+
+[Install]
+WantedBy=multi-user.target

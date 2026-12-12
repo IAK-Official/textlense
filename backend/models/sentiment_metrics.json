@@ -1,0 +1,56 @@
+{
+  "dataset": "Twitter US Airline Sentiment",
+  "train_rows": 11413,
+  "test_rows": 2854,
+  "labels": [
+    "positive",
+    "neutral",
+    "negative"
+  ],
+  "baseline": {
+    "label": "negative",
+    "accuracy": 0.6356
+  },
+  "vader": {
+    "accuracy": 0.5463,
+    "macro_f1": 0.5093,
+    "confusion_matrix": [
+      [
+        398,
+        32,
+        15
+      ],
+      [
+        266,
+        244,
+        85
+      ],
+      [
+        536,
+        361,
+        917
+      ]
+    ]
+  },
+  "trained_model": {
+    "accuracy": 0.795,
+    "macro_f1": 0.7474,
+    "confusion_matrix": [
+      [
+        328,
+        59,
+        58
+      ],
+      [
+        45,
+        402,
+        148
+      ],
+      [
+        67,
+        208,
+        1539
+      ]
+    ]
+  }
+}

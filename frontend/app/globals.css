@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+/* The daytime colour theme. Change a colour here and it changes everywhere. */
+@theme {
+  --font-sans: var(--font-figtree), "Segoe UI", sans-serif;
+  --color-ink: #12324a;
+  --color-soft: #4b6b82;
+  --color-line: #d6e8f5;
+  --color-sky-wash: #eaf7ff;
+  --color-sun: #ffd23f;
+  --color-sun-deep: #ffbf00;
+  --color-ocean: #0369a1;
+}
+
+body {
+  color: var(--color-ink);
+  background: linear-gradient(#bfe6ff, #eaf7ff 420px, #fffdf3 1100px) no-repeat #fffdf3;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-ocean);
+  outline-offset: 2px;
+}
+
+@layer components {
+  .button-main {
+    @apply inline-block cursor-pointer rounded-full bg-sun px-6 py-2.5 font-bold text-ink shadow-sm transition-colors hover:bg-sun-deep disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .button-light {
+    @apply inline-block cursor-pointer rounded-full border border-line bg-white px-4 py-2 text-sm font-semibold text-ocean transition-colors hover:bg-sky-wash disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .field {
+    @apply w-full rounded-xl border border-line bg-white px-3 py-2 text-ink;
+  }
+}

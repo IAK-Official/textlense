@@ -1,0 +1,20 @@
+# Secrets
+.env
+.env.local
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Uploaded files and results (temporary)
+backend/temp_data/
+
+# Raw training data (downloaded from Kaggle, not shipped)
+backend/training/data/*
+!backend/training/data/README.md
+
+# Node
+node_modules/
+.next/
+out/

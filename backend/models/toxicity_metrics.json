@@ -1,0 +1,39 @@
+{
+  "dataset": "Jigsaw Toxic Comment Classification (Wikipedia comments)",
+  "train_rows": 40000,
+  "test_rows": 10000,
+  "toxic_share": 0.0963,
+  "roc_auc": 0.9677,
+  "at_default_threshold": {
+    "threshold": 0.5,
+    "precision": 0.6565,
+    "recall": 0.8255,
+    "f1": 0.7314,
+    "confusion_matrix": [
+      [
+        8621,
+        416
+      ],
+      [
+        168,
+        795
+      ]
+    ]
+  },
+  "at_app_threshold": {
+    "threshold": 0.8,
+    "precision": 0.8954,
+    "recall": 0.5421,
+    "f1": 0.6753,
+    "confusion_matrix": [
+      [
+        8976,
+        61
+      ],
+      [
+        441,
+        522
+      ]
+    ]
+  }
+}
